@@ -1,0 +1,28 @@
+[package]
+name = "magento-index"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "magento-index"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+indicatif = "0.17"
+comfy-table = "7"
+rusqlite = { version = "0.38", features = ["bundled"] }
+sqlite-vec = "0.1"
+tree-sitter = "0.23"
+tree-sitter-php = "0.23"
+roxmltree = "0.20"
+fastembed = { version = "5", features = ["metal"] }
+ort = { version = "2.0.0-rc.12", features = ["coreml"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+hex = "0.4"
+rayon = "1"
+walkdir = "2"
+anyhow = "1"
+dirs = "5"
